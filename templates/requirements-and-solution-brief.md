@@ -95,10 +95,23 @@ customer accepts the result.
 
 - Prototype or implementation milestone:
 - Evaluation milestone:
+- Architecture decision record:
+- ARB, or equivalent review, required:
+- Architecture review date:
 - Customer review:
 - Rollout decision:
 - Handoff target:
 - Product or engineering dependency:
+
+## Architecture review path
+
+- What decision needs architectural review?
+- Which policy or review trigger applies?
+- Who is authorized to decide?
+- What evidence must be in the pre-read?
+- What remains unresolved before review?
+- Review outcome:
+- Conditions and owners:
 
 ## Decision record
 
