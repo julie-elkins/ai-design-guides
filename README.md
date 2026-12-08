@@ -19,6 +19,12 @@ production operations, workflow evidence, measurement validity, and security.
 Use the [Claude Architect Lab](https://github.com/julie-elkins/claude-architect-lab)
 when you are ready for the first guided build path.
 
+For a concrete learner-facing implementation, inspect the
+[AI Training Coach](https://github.com/julie-elkins/ai-training-coach). Its
+[curriculum-update workflow](https://github.com/julie-elkins/ai-training-coach/blob/main/curriculum-update.html)
+shows how a source revision can produce a reviewable update packet without
+automatically publishing new learning material.
+
 ### Design-pattern reader
 
 Start with the [Agent Systems Design Guide](https://github.com/julie-elkins/agent-systems-design-guide).
