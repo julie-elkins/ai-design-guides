@@ -72,6 +72,9 @@ Use this short path:
 - [Agent Systems Design Guide](https://github.com/julie-elkins/agent-systems-design-guide)
   -- reusable patterns for agents, evaluations, technical-content systems, MCP
   servers, and developer tools.
+- [Customer Discovery and Solution Working Session](templates/customer-discovery-and-solution-working-session.md)
+  -- a reusable FDE meeting template for clarifying customer outcomes,
+  requirements, constraints, ambiguity, evidence, tradeoffs, and next actions.
 - [Research Design Guide for AI Systems](https://github.com/julie-elkins/agent-systems-design-guide/blob/main/RESEARCH_DESIGN_GUIDE.md)
   -- how to define a bounded research question, lock a protocol, build a reproducible
   artifact, report uncertainty, and keep claims within the evidence.
