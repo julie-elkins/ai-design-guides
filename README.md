@@ -77,7 +77,8 @@ Use this short path:
   requirements, constraints, ambiguity, evidence, tradeoffs, and next actions.
 - [FDE Customer Delivery Templates](templates/README.md)
   -- a connected set of engagement, discovery, workflow-mapping, solution,
-  evaluation, rollout, handoff, adoption, and field-feedback templates.
+  architecture-decision, architecture-review, evaluation, rollout, handoff,
+  adoption, and field-feedback templates.
 - [Research Design Guide for AI Systems](https://github.com/julie-elkins/agent-systems-design-guide/blob/main/RESEARCH_DESIGN_GUIDE.md)
   -- how to define a bounded research question, lock a protocol, build a reproducible
   artifact, report uncertainty, and keep claims within the evidence.

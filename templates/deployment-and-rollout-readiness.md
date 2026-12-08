@@ -24,6 +24,14 @@ recovered by an identified owner.
 - [ ] Evaluation results meet the agreed decision rule.
 - [ ] Known limitations have been explained.
 
+### Architecture governance
+
+- [ ] The relevant ADRs are linked.
+- [ ] ARB, or equivalent architecture review, was assessed.
+- [ ] Required architecture review is complete, or its conditions and owner are
+      recorded.
+- [ ] Customer-facing commitments match the reviewed scope.
+
 ### Access and security
 
 - [ ] Required accounts, roles, and permissions are approved.
