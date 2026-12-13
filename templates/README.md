@@ -13,6 +13,12 @@ engagement; create the smallest evidence set that supports the next decision.
 Charter → Discover → Map → Specify → Decide → Evaluate → Review → Deploy → Adopt → Learn
 ```
 
+When an agent contributes to the work, add the
+[Agent Change and Provenance Review](agent-change-and-provenance-review.md)
+where it helps preserve the accepted interpretation, evidence boundary, and
+human decision. Use the smallest useful record; do not retain an entire agent
+conversation when a reviewed specification or decision record is sufficient.
+
 ### 1. Frame the engagement
 
 Use the [Engagement Charter](engagement-charter.md) before the first working
@@ -90,6 +96,10 @@ Use the [Field-to-Product Feedback](field-to-product-feedback.md) record when a
 customer need, workaround, failure pattern, or enablement gap could improve the
 product or help the next customer start faster.
 
+Separate what is reusable from what is local to one customer, repository, or
+deployment. A reusable pattern should include its evidence boundary and
+limitations; a local workaround should remain labeled as local.
+
 ## Optional: review a failure
 
 Use the [Incident and Reliability Review](incident-and-reliability-review.md)
@@ -106,6 +116,9 @@ For a small engagement, start with:
 3. [Evaluation and Success Plan](evaluation-and-success-plan.md)
 4. [Deployment and Rollout Readiness](deployment-and-rollout-readiness.md)
 5. [Handoff and Adoption Runbook](handoff-and-adoption-runbook.md)
+
+Add the [Agent Change and Provenance Review](agent-change-and-provenance-review.md)
+when an agent-assisted change needs a visible interpretation and review trail.
 
 The goal is not paperwork. The goal is a defensible chain from customer need to
 technical decision, evidence, ownership, and reusable learning.
