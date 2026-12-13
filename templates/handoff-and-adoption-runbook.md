@@ -65,6 +65,15 @@ respond to failure, measure adoption, and make a safe change.
 - What evaluation must pass before release?
 - How are configuration and version changes recorded?
 - What is the rollback or disablement path?
+- If an agent helped make the change, where is the accepted specification or
+  decision record?
+- Which conversation or run metadata is retained, who can access it, and when
+  is it deleted?
+- Which evidence must be rerun before the new owner accepts the change?
+
+Use the [Agent Change and Provenance Review](agent-change-and-provenance-review.md)
+when the agent's contribution could otherwise make the decision or change
+difficult to reconstruct.
 
 ## Training and enablement
 

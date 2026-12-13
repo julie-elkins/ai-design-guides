@@ -84,7 +84,7 @@ Use this short path:
 - [FDE Customer Delivery Templates](templates/README.md)
   -- a connected set of engagement, discovery, workflow-mapping, solution,
   architecture-decision, architecture-review, evaluation, rollout, handoff,
-  adoption, and field-feedback templates.
+  adoption, field-feedback, and agent-change-provenance templates.
 - [Research Design Guide for AI Systems](https://github.com/julie-elkins/agent-systems-design-guide/blob/main/RESEARCH_DESIGN_GUIDE.md)
   -- how to define a bounded research question, lock a protocol, build a reproducible
   artifact, report uncertainty, and keep claims within the evidence.
